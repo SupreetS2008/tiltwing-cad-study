@@ -1,22 +1,20 @@
-# Tilt-wing airframe | Conceptual CAD study
+# Tilt-wing airframe · Concept CAD study
 
-![CAD](https://img.shields.io/badge/CAD-500000?style=flat-square) ![STEP](https://img.shields.io/badge/STEP-Interchange-blue?style=flat-square) ![Status](https://img.shields.io/badge/Status-Concept-orange?style=flat-square)
+An early CAD exploration for a compact RC aircraft project. The goal is to learn how airframe geometry and tilt-wing concepts can be represented and iterated before committing to a working prototype.
 
-**A conceptual CAD exploration of a compact radio-controlled aircraft with a tilt-wing layout.**
+## Files
 
-## Objective
+| File | Purpose |
+| --- | --- |
+| `Tiltwing_Study.step` | Editable/interchange CAD geometry (STEP) |
+| `Tiltwing_Study.stl` | Triangulated mesh for visualization and inspection |
 
-Explore airframe geometry in CAD before committing to a physical prototype. Develop a repeatable workflow for reviewing a three-dimensional design, identifying constraints, and iterating toward a testable concept.
+Import the STEP file into a CAD application such as Fusion or FreeCAD to inspect the geometry. Import the STL into a mesh viewer or slicer for a visual check.
 
-## Design artifacts
+## Status and limitations
 
-- STEP geometry for inspection and further CAD development.
-- STL mesh for viewing and geometry inspection.
+**Concept only.** The files represent a design study rather than a complete build package. No aerodynamic analysis, structural analysis, propulsion integration, weight estimate, stability testing, or flight validation is claimed. Do not treat the model as flight-ready.
 
-The locally prepared design files are awaiting upload. This repository currently documents the concept.
+Next steps for the design workflow: document requirements, verify geometric consistency, establish mass properties and simulation assumptions, and validate the concept through appropriate engineering review.
 
-## Engineering limitations
-
-This is not a flight-ready design. Aerodynamic performance, structural integrity, mass properties, propulsion integration, stability, and flight testing are not established. Future work includes requirements definition, independent engineering review, and model validation.
-
-[Back to my engineering profile](https://github.com/SupreetS2008)
+Built with AI-assisted CAD exploration.
