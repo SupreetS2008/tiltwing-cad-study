@@ -2,6 +2,14 @@
 
 An early CAD exploration for a compact RC aircraft project. The goal is to learn how airframe geometry and tilt-wing concepts can be represented and iterated before committing to a working prototype.
 
+## CAD views
+
+| Isometric | Top-down |
+| --- | --- |
+| ![Isometric view of tilt-wing study](assets/tiltwing-isometric.png) | ![Top-down view of tilt-wing study](assets/tiltwing-top.png) |
+
+Rendered directly from the STL geometry for visual inspection. These images are conceptual model previews, not evidence of flight validation.
+
 ## Files
 
 | File | Purpose |
