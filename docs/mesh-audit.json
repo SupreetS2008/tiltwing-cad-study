@@ -1,0 +1,21 @@
+{
+  "triangles": 10258,
+  "degenerate_triangles": 0,
+  "bounds_min": [
+    -91.36447143554688,
+    -18.04712677001953,
+    -109.03067016601562
+  ],
+  "bounds_max": [
+    140.07618713378906,
+    37.115631103515625,
+    155.88619995117188
+  ],
+  "extent": [
+    231.44065856933594,
+    55.162757873535156,
+    264.9168701171875
+  ],
+  "surface_area_native_units_squared": 42228.51430936597,
+  "unit_note": "STL does not store units; values use the export's native units."
+}

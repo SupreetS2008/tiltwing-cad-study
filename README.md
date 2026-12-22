@@ -39,3 +39,25 @@ cd tiltwing-cad-study
 ```
 
 Open the STEP file with your CAD application or the STL with a mesh viewer. Compare the geometry against the two rendered views above. The deliverable is the published concept CAD study; physical simulation, manufacturing and flight remain future design stages.
+
+## Reproducible mesh audit
+
+[![CAD checks](https://github.com/SupreetS2008/tiltwing-cad-study/actions/workflows/ci.yml/badge.svg)](https://github.com/SupreetS2008/tiltwing-cad-study/actions/workflows/ci.yml)
+
+The binary STL export can be inspected with a dependency-free Python 3.11+ tool. It checks the declared mesh size, finite vertex coordinates, triangle count, degenerate triangles, axis-aligned extents and surface area. The checked-in [audit output](docs/mesh-audit.json) is generated from the published STL, not a simulated flight result.
+
+| Metric | Result |
+| --- | ---: |
+| Triangle count | 10,258 |
+| Exactly zero-area triangles | 0 |
+| X / Y / Z extents | 231.44 / 55.16 / 264.92 native STL units |
+| Summed triangle area | 42,228.51 native units² |
+
+STL does not encode units; these are native export coordinates, **not confirmed millimeters**. A nondegenerate mesh does not establish watertightness, structural integrity or flight readiness.
+
+```sh
+python3 src/mesh_audit.py Tiltwing_Study.stl
+python3 -m unittest discover -s tests -v
+```
+
+The test suite verifies the calculation against synthetic geometry, rejection of invalid data, and successful inspection of the actual model. GitHub Actions runs the checks on every push. This addition demonstrates a repeatable engineering verification workflow and was developed with AI assistance.
