@@ -2,6 +2,8 @@
 
 An early CAD exploration for a compact RC aircraft project. The goal is to learn how airframe geometry and tilt-wing concepts can be represented and iterated before committing to a working prototype.
 
+**[Engineering case study](https://supreets2008.github.io/engineering-portfolio/#project-tiltwing)** · [Download STEP](Tiltwing_Study.step) · [Interactive mesh viewer on GitHub](Tiltwing_Study.stl)
+
 ## CAD views
 
 | Isometric | Top-down |
@@ -26,3 +28,14 @@ Import the STEP file into a CAD application such as Fusion or FreeCAD to inspect
 Next steps for the design workflow: document requirements, verify geometric consistency, establish mass properties and simulation assumptions, and validate the concept through appropriate engineering review.
 
 Built with AI-assisted CAD exploration.
+
+## Inspect the design locally
+
+Prerequisites: Git and a CAD/mesh application with STEP or STL support (e.g. FreeCAD). No software build, credentials or API keys are needed.
+
+```sh
+git clone https://github.com/SupreetS2008/tiltwing-cad-study.git
+cd tiltwing-cad-study
+```
+
+Open the STEP file with your CAD application or the STL with a mesh viewer. Compare the geometry against the two rendered views above. The deliverable is the published concept CAD study; physical simulation, manufacturing and flight remain future design stages.
